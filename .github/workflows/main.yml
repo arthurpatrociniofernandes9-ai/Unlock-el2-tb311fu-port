@@ -34,7 +34,7 @@ jobs:
             bc bison build-essential curl flex git libelf-dev libssl-dev \
             python3 rsync unzip zip zstd llvm lld
           mkdir -p "$HOME/.local/bin"
-          curl -fsSL https://googleapis.com -o "$HOME/.local/bin/repo"
+          curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o "$HOME/.local/bin/repo"
           chmod +x "$HOME/.local/bin/repo"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           git config --global user.name "github-actions"
